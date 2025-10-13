@@ -23,7 +23,7 @@ Tu objetivo es asegurar la calidad de los componentes y flujos clave implementan
 
 ## Qué debes hacer
 
-1. Pruebas unitarias e integración (Jest + RTL):
+1. Crear pruebas unitarias e integración (Jest + RTL):
    - Cubre los componentes `ArticleCard`, `ArticleList` y `SearchBar`.
    - Valida render, props, interacciones y estados (vacío, error si lo agregas, etc.).
 2. Prueba E2E (Cypress) / Deseable no Excluyente:
@@ -36,7 +36,7 @@ Tu objetivo es asegurar la calidad de los componentes y flujos clave implementan
 4. Cobertura:
    - Genera reporte de cobertura de Jest y verifica que supere el 80% global.
 5. Documentación de pruebas:
-   - Documenta brevemente en este README los pasos de prueba realizados y hallazgos relevantes (bugs, riesgos, mejoras sugeridas).
+   - Documentar en un archivo brevemente los pasos de prueba realizados y hallazgos relevantes (bugs, riesgos, mejoras sugeridas).
 6. Control de versiones:
    - Usa git para guardar el avance de tu trabajo y solicita un pull request al finalizar.
 
