@@ -70,19 +70,20 @@ Tu objetivo es asegurar la calidad de los componentes y flujos clave implementan
 
 ## Control de versiones
 
-- Este proyecto se encuentra en un repositorio público de GitHub. Para contribuir, sigue estos pasos:
-  1. **Fork del Repositorio**: Haz un fork del repositorio a tu cuenta de GitHub.
-  2. **Clona tu Fork**: Clona tu fork en tu máquina local usando:
-     ```bash
-     git clone https://github.com/angelhurst/prueba-tecnica
-     ```
-  3. **Crea una Nueva Rama desde `Dev-tester`**: Asegúrate de estar en la rama `Dev-tester` antes de crear tu rama de trabajo:
-     ```bash
-     git checkout Dev-tester
-     git checkout -b nombre-de-tu-rama
-     ```
-  4. **Realiza tus Cambios**: Haz los cambios necesarios y realiza commits con mensajes descriptivos.
-  5. **Envía un Pull Request**: Una vez que hayas terminado, envía un pull request desde tu fork al repositorio original.
+Este proyecto se encuentra en un repositorio público de GitHub. Para contribuir, sigue estos pasos:
+
+1. **Fork del Repositorio**: Haz un fork del repositorio a tu cuenta de GitHub.
+2. **Clona tu Fork**: Clona tu fork en tu máquina local usando:
+   ```bash
+   git clone https://github.com/angelhurst/prueba-tecnica
+   ```
+3. **Crea una Nueva Rama desde `Dev-tester`**: Asegúrate de estar en la rama `Dev-tester` antes de crear tu rama de trabajo:
+   ```bash
+   git checkout Dev-tester
+   git checkout -b nombre-de-tu-rama
+   ```
+4. **Realiza tus Cambios**: Haz los cambios necesarios y realiza commits con mensajes descriptivos.
+5. **Envía un Pull Request**: Una vez que hayas terminado, envía un pull request desde tu fork al repositorio original.
 
 ## Notas
 
