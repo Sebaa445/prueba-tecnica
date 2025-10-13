@@ -18,7 +18,7 @@ describe('Article List', () => {
     // Filtrar
     cy.findByRole('textbox', { name: /buscar/i }).type('Cypress')
     cy.findAllByLabelText('article-card').each(($el) => {
-      cy.wrap($el).contains(/cypress/i)
+      cy.wrap($el).contains(/Cypress/i)
     })
   })
 })
