@@ -32,11 +32,13 @@ Tu objetivo es asegurar la calidad de los componentes y flujos clave implementan
    - Valida la navegación entre páginas (paginación) si aplica para el dataset.
 3. Análisis de diseño:
    - Revisa el diseño en Figma y documenta al menos dos diferencias visuales observadas entre la UI renderizada y el diseño.
-   - Placeholder: https://www.figma.com/file/XXXXXXXX/dev-tester-assessment
+   - Placeholder: https://www.figma.com/design/57tKDYPYvBlMp4AGjloNFq/Dev-Tester-Test?node-id=0-1&t=fxFXpexFDtUMtlx0-1
 4. Cobertura:
    - Genera reporte de cobertura de Jest y verifica que supere el 80% global.
 5. Documentación de pruebas:
    - Documenta brevemente en este README los pasos de prueba realizados y hallazgos relevantes (bugs, riesgos, mejoras sugeridas).
+6. Control de versiones:
+   - Usa git para guardar el avance de tu trabajo y solicita un pull request al finalizar.
 
 ## Scripts
 
