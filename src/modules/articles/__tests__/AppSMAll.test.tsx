@@ -91,7 +91,7 @@ describe('App', () => {
 
     fireEvent.click(nextBtn)
     await waitFor(() => {
-      expect(screen.getByText(/Vite y Jest/i)).toBeInTheDocument()
+      expect(screen.getByText(/E2E/i)).toBeInTheDocument()
       expect(screen.getByTestId('page-indicator')).toHaveTextContent('Página 2 de 2')
     })
 

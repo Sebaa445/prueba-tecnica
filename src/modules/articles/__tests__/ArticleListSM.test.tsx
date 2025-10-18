@@ -61,7 +61,7 @@ describe('ArticleList', () => {
 
     fireEvent.click(nextBtn)
     expect(screen.getByText(/RTL vs Enzyme/i)).toBeInTheDocument()
-    expect(screen.getByText(/Vite y Jest/i)).toBeInTheDocument()
+    expect(screen.getByText(/e2e/i)).toBeInTheDocument()
     expect(screen.getByText(/Mocking de Fetch/i)).toBeInTheDocument()
     expect(screen.getByTestId('page-indicator')).toHaveTextContent('Página 2 de 2')
 
