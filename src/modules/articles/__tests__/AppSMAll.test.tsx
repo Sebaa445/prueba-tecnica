@@ -50,7 +50,7 @@ beforeAll(() => {
 })
 
 describe('App', () => {
-  test('renderiza header, SearchBar y carga artículos', async () => {
+  test('Renderiza el header, SearchBar y la carga artículos', async () => {
     render(<App />)
 
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Dev Tester Assessment')
@@ -66,7 +66,7 @@ describe('App', () => {
     expect(screen.getByTestId('page-indicator')).toHaveTextContent('Página 1 de 2')
   })
 
-  test('permite filtrar artículos usando SearchBar', async () => {
+  test('Filtro de  artículos usando SearchBar', async () => {
     render(<App />)
     const input = screen.getByRole('textbox', { name: /buscar/i })
 
@@ -79,7 +79,7 @@ describe('App', () => {
     })
   })
 
-  test('permite navegar entre páginas', async () => {
+  test('Navegar entre páginas', async () => {
     render(<App />)
 
     await waitFor(() => screen.getByText(/Introducción a Testing en React/i))

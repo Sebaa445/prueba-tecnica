@@ -14,7 +14,7 @@ describe('Prueba SM', () => {
     cy.wait(2000)
   })
 
-  it.only('SearchBar correcto', () => {
+  it('SearchBar correcto', () => {
     cy.get('[aria-label="article-card"]')
       .its('length')
       .then((initialCount) => {
@@ -71,7 +71,9 @@ describe('Prueba SM', () => {
           cy.wait(2000)
         }
         cy.get('[data-testid="page-indicator"]').should('contain', 'Página 1')
+        cy.wait(2000)
         cy.get('[aria-label="prev"]').should('not.be.disabled')
+        cy.wait(2000)
       })
   })
 })

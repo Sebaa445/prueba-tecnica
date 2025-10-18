@@ -42,7 +42,7 @@ describe('ArticleList', () => {
     }
   ]
 
-  test('renderiza correctamente la primera página de artículos', () => {
+  test('Renderiza primera página de artículos', () => {
     render(<ArticleList items={articles} pageSize={3} />)
 
     expect(screen.getAllByRole('article')).toHaveLength(3)
@@ -53,7 +53,7 @@ describe('ArticleList', () => {
     expect(screen.getByTestId('page-indicator')).toHaveTextContent('Página 1 de 2')
   })
 
-  test('permite navegar entre páginas', () => {
+  test('Navegar entre páginas', () => {
     render(<ArticleList items={articles} pageSize={3} />)
 
     const nextBtn = screen.getByLabelText('next')
@@ -69,7 +69,7 @@ describe('ArticleList', () => {
     expect(nextBtn).toBeDisabled()
   })
 
-  test('muestra mensaje si no hay artículos', () => {
+  test('Muestra mensaje de error si no hay artículos', () => {
     render(<ArticleList items={[]} />)
     expect(screen.getByRole('status')).toHaveTextContent('No hay artículos')
   })
